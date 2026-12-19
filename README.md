@@ -28,7 +28,7 @@ Analysis of the relationship between GDP and unemployment across income groups, 
 - The regression confirms that unemployment responds to GDP growth in high-income countries, and that this response is significantly weaker in low-income and lower-middle-income countries. The difference in slopes is statistically significant even with country-clustered standard errors.
 
 ## Visualizations
-![GDP vs Unemployment](images/chart1.png)
+![GDP vs Unemployment](images/gdp_vs_unemployment.png)
 
 ## Tools Used
 Python, Jupyter Notebook, pandas, matplotlib
