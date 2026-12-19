@@ -11,9 +11,11 @@ Analysis of the relationship between GDP and unemployment across income groups, 
 - Period covered: 1960-2025
 
 ## Methodology
-1. Data cleaning (missing values, filtering countries/regions)
-2. Grouping countries by income classification
-3. Analysis and visualization in Python (pandas, matplotlib/seaborn)
+1. Installed relevant libraries such as seaborn, matplotlib and more
+2. Imported the data from World Bank Open Data
+4. Data cleaning (missing values, filtering countries/regions)
+5. Grouping countries by income classification
+6. Analysis and visualization in Python (pandas, matplotlib/seaborn)
 
 ## Key Findings
 - Global GDP is extremely unevenly distributed, spanning about six orders of magnitude, from roughly $10⁸ to over $10¹⁴
