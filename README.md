@@ -16,7 +16,14 @@ Analysis of the relationship between GDP and unemployment across income groups, 
 3. Analysis and visualization in Python (pandas, matplotlib/seaborn)
 
 ## Key Findings
-- Add your 2-3 main findings here, with numbers if you can
+- Global GDP is extremely unevenly distributed, spanning about six orders of magnitude, from roughly $10⁸ to over $10¹⁴
+- The US has led in GDP throughout, but China's rise since the mid-1990s is the dominant story, while India's growth is real but far smaller in absolute terms.
+- Unemployment rates are right-skewed. Most countries cluster at low-to-moderate rates (about 4-8%), while a small number of countries have very high rates of 20-33%.
+- The US unemployment rate is highly cyclical, swinging with recessions, while India's was nearly flat for almost three decades and China's drifted up gently. By 2025 all three converge at about 4-5%.
+- Larger economies tend to have slightly lower unemployment, but the relationship is weak. GDP size explains very little of the variation in unemployment across countries.
+- Growth and unemployment move together in the way Okun's law predicts, but only in richer economies. The negative correlation between GDP growth and the change in unemployment strengthens steadily with income group, from essentially zero in low-income countries to moderate in high-income ones.
+- Unemployment responds more to GDP growth the richer the country is. A 1 percentage point rise in growth lowers unemployment by about 0.03 pp in high-income countries, but by almost nothing in low-income ones.
+- The regression confirms that unemployment responds to GDP growth in high-income countries, and that this response is significantly weaker in low-income and lower-middle-income countries. The difference in slopes is statistically significant even with country-clustered standard errors.
 
 ## Visualizations
 ![GDP vs Unemployment](images/chart1.png)
