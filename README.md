@@ -1,8 +1,4 @@
 # GDP-Unemployment
-Analysis of the relationship between GDP and unemployment across income groups, using World Bank data, Python, and data visualization.
-# GDP-Unemployment
-
-Analysis of the relationship between GDP and unemployment across income groups, using World Bank data, Python, and data visualization.
 
 ## Objectives
 - Examine how GDP growth relates to unemployment
