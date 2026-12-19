@@ -2,13 +2,13 @@
 Analysis of the relationship between GDP and unemployment across income groups, using World Bank data, Python, and data visualization.
 
 ## Objectives
-- Examine how GDP growth relates to unemployment
-- Compare the relationship across income groups (low, lower-middle, upper-middle, high)
+- To examine how GDP growth relates to unemployment
+- To compare the relationship across income groups (low, lower-middle, upper-middle, high)
 
 ## Dataset
 - Source: [World Bank Open Data](https://data.worldbank.org/)
 - Indicators: GDP growth, total unemployment (% of labour force)
-- Period covered: add years here
+- Period covered: 1960-2025
 
 ## Methodology
 1. Data cleaning (missing values, filtering countries/regions)
@@ -30,4 +30,4 @@ Python, Jupyter Notebook, pandas, matplotlib
 3. Open the notebook in Jupyter and run all cells
 
 ## Author
-Your Name | [LinkedIn](your-link)
+Gauri Shukla 
